@@ -24,3 +24,30 @@ video-agent/
 ├── utils/                # Audio processing & PDF/TXT export utilities
 ├── requirements.txt      # Python dependencies
 └── .gitignore            # Excludes .env, virtual environments, and local vector DBs
+```
+
+## Setup & Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Tamanna-2401/video-agent.git](https://github.com/Tamanna-2401/video-agent.git)
+   cd video-agent
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+   *(Make sure `ffmpeg` is installed on your system.)*
+
+3. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your API keys:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key
+   SARVAM_API_KEY=your_sarvam_api_key
+   ```
+
+4. **Run the application:**
+   ```bash
+   streamlit run app.py
+   ```
